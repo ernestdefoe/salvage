@@ -13,7 +13,7 @@ use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * GET /api/salvage/links?show=broken&kind=image&q=example.com&page=2
+ * GET /api/salvage/links?show=broken&kind=image&q=example.com&page=2.
  *
  * Admins only. Twenty links a page, each with how many posts hold it and the
  * first of them, in three queries whatever the page holds.

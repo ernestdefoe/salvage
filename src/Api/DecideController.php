@@ -17,7 +17,7 @@ use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Server\RequestHandlerInterface;
 
 /**
- * POST /api/salvage/links/{id} {"action": "...", "replacement": "https://..."}
+ * POST /api/salvage/links/{id} {"action": "...", "replacement": "https://..."}.
  *
  *   replace   point the link at another URL (the visible text stays)
  *   archive   point it at its archive.org copy

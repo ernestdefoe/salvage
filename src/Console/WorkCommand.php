@@ -2,8 +2,8 @@
 
 namespace Ernestdefoe\Salvage\Console;
 
-use Ernestdefoe\Salvage\Work\Runner;
 use Ernestdefoe\Salvage\Work\Enqueue;
+use Ernestdefoe\Salvage\Work\Runner;
 use Flarum\Console\AbstractCommand;
 use Symfony\Component\Console\Input\InputOption;
 
@@ -18,7 +18,6 @@ use Symfony\Component\Console\Input\InputOption;
  */
 class WorkCommand extends AbstractCommand
 {
-
     protected function configure(): void
     {
         $this->setName('salvage:work')
