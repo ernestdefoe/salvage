@@ -38,7 +38,11 @@
                 "name": "fas fa-life-ring",
                 "backgroundColor": "#0f766e",
                 "color": "#ffffff"
-            }
+            },
+            "optional-dependencies": [
+                "fof/upload",
+                "flarum/flags"
+            ]
         },
         "flarum-cli": {
             "modules": {
