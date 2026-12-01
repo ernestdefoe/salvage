@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 /**
  * Decides whether an IP address is one the forum may connect to.

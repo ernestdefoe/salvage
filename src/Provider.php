@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage;
+namespace ErnestDefoe\Salvage;
 
-use Ernestdefoe\Salvage\Net\CurlTransport;
-use Ernestdefoe\Salvage\Net\DnsResolver;
-use Ernestdefoe\Salvage\Net\Resolver;
-use Ernestdefoe\Salvage\Net\Transport;
+use ErnestDefoe\Salvage\Net\CurlTransport;
+use ErnestDefoe\Salvage\Net\DnsResolver;
+use ErnestDefoe\Salvage\Net\Resolver;
+use ErnestDefoe\Salvage\Net\Transport;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Foundation\Config;
 

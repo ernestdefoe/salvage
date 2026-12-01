@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Work;
+namespace ErnestDefoe\Salvage\Work;
 
 use Carbon\Carbon;
 use Flarum\Extension\ExtensionManager;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 use GuzzleHttp\Psr7\Uri;
 use GuzzleHttp\Psr7\UriResolver;

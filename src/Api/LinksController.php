@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Api;
+namespace ErnestDefoe\Salvage\Api;
 
-use Ernestdefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Link;
 use Flarum\Http\RequestUtil;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Eloquent\Builder;

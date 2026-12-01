@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Work;
+namespace ErnestDefoe\Salvage\Work;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Settings;
-use Ernestdefoe\Salvage\Tracker;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Tracker;
 use Illuminate\Contracts\Cache\LockProvider;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Contracts\Filesystem\Factory;

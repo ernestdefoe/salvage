@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Work;
+namespace ErnestDefoe\Salvage\Work;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Net\Fetcher;
-use Ernestdefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Net\Fetcher;
+use ErnestDefoe\Salvage\Net\Refused;
 use Illuminate\Contracts\Cache\Repository as Cache;
 
 /**

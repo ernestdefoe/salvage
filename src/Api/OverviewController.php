@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Api;
+namespace ErnestDefoe\Salvage\Api;
 
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Settings;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Cache\Repository as Cache;

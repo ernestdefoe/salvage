@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage;
+namespace ErnestDefoe\Salvage;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Content\Xml;
-use Ernestdefoe\Salvage\Net\Refused;
-use Ernestdefoe\Salvage\Net\UrlGuard;
+use ErnestDefoe\Salvage\Content\Xml;
+use ErnestDefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Net\UrlGuard;
 use Flarum\Foundation\Config;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Support\Collection;

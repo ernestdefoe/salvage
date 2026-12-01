@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 /**
  * Plain ext-curl, not Guzzle: Guzzle switches to PHP streams for streamed

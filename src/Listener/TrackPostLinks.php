@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Listener;
+namespace ErnestDefoe\Salvage\Listener;
 
-use Ernestdefoe\Salvage\Tracker;
+use ErnestDefoe\Salvage\Tracker;
 use Flarum\Post\CommentPost;
 use Psr\Log\LoggerInterface;
 use Throwable;

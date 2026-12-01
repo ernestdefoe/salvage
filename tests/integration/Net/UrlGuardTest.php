@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Net;
+namespace ErnestDefoe\Salvage\Tests\integration\Net;
 
-use Ernestdefoe\Salvage\Net\Refused;
-use Ernestdefoe\Salvage\Net\UrlGuard;
+use ErnestDefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Net\UrlGuard;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;

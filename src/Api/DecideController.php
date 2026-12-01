@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Api;
+namespace ErnestDefoe\Salvage\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Work\Applier;
-use Ernestdefoe\Salvage\Work\Flagger;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Work\Applier;
+use ErnestDefoe\Salvage\Work\Flagger;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

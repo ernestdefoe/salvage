@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage;
+namespace ErnestDefoe\Salvage;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 

@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Work;
+namespace ErnestDefoe\Salvage\Work;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Tracker;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Tracker;
 use Illuminate\Contracts\Filesystem\Factory;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Support\Collection;

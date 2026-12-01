@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
 use PHPUnit\Framework\Attributes\Test;
 

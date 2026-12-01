@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Net;
+namespace ErnestDefoe\Salvage\Tests\integration\Net;
 
-use Ernestdefoe\Salvage\Net\Fetcher;
-use Ernestdefoe\Salvage\Net\Refused;
-use Ernestdefoe\Salvage\Tests\integration\Fakes\FakeResolver;
-use Ernestdefoe\Salvage\Tests\integration\Fakes\FakeTransport;
+use ErnestDefoe\Salvage\Net\Fetcher;
+use ErnestDefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Tests\integration\Fakes\FakeResolver;
+use ErnestDefoe\Salvage\Tests\integration\Fakes\FakeTransport;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 

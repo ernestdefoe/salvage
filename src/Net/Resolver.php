@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 /**
  * Looks a host name up in DNS. An interface so tests can answer with any

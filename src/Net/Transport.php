@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 /**
  * Sends one request to one already-approved address, following nothing.

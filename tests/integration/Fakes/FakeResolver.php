@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Fakes;
+namespace ErnestDefoe\Salvage\Tests\integration\Fakes;
 
-use Ernestdefoe\Salvage\Net\Refused;
-use Ernestdefoe\Salvage\Net\Resolver;
+use ErnestDefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Net\Resolver;
 
 class FakeResolver implements Resolver
 {

@@ -1,11 +1,11 @@
 <?php
 
-use Ernestdefoe\Salvage\Api;
-use Ernestdefoe\Salvage\Console\WorkCommand;
-use Ernestdefoe\Salvage\Listener\TrackPostLinks;
-use Ernestdefoe\Salvage\Provider;
-use Ernestdefoe\Salvage\Settings;
-use Ernestdefoe\Salvage\Work\Mirror;
+use ErnestDefoe\Salvage\Api;
+use ErnestDefoe\Salvage\Console\WorkCommand;
+use ErnestDefoe\Salvage\Listener\TrackPostLinks;
+use ErnestDefoe\Salvage\Provider;
+use ErnestDefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Work\Mirror;
 use Flarum\Extend;
 use Flarum\Foundation\Paths;
 use Flarum\Http\UrlGenerator;

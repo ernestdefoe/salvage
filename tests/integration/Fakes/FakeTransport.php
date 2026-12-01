@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Fakes;
+namespace ErnestDefoe\Salvage\Tests\integration\Fakes;
 
-use Ernestdefoe\Salvage\Net\Refused;
-use Ernestdefoe\Salvage\Net\Response;
-use Ernestdefoe\Salvage\Net\Transport;
+use ErnestDefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Net\Response;
+use ErnestDefoe\Salvage\Net\Transport;
 
 /**
  * Answers with scripted responses, in order, and records what was sent.

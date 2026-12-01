@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Api;
+namespace ErnestDefoe\Salvage\Api;
 
 use Illuminate\Database\ConnectionInterface;
 

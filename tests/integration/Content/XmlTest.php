@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Content;
+namespace ErnestDefoe\Salvage\Tests\integration\Content;
 
-use Ernestdefoe\Salvage\Content\Xml;
+use ErnestDefoe\Salvage\Content\Xml;
 use Flarum\Formatter\Formatter;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

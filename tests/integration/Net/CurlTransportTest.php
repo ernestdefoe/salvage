@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Net;
+namespace ErnestDefoe\Salvage\Tests\integration\Net;
 
-use Ernestdefoe\Salvage\Net\CurlTransport;
-use Ernestdefoe\Salvage\Net\Refused;
+use ErnestDefoe\Salvage\Net\CurlTransport;
+use ErnestDefoe\Salvage\Net\Refused;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration\Net;
+namespace ErnestDefoe\Salvage\Tests\integration\Net;
 
-use Ernestdefoe\Salvage\Net\Address;
+use ErnestDefoe\Salvage\Net\Address;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;

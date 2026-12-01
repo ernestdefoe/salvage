@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Link;
 use Flarum\Formatter\Formatter;
 use PHPUnit\Framework\Attributes\Test;
 use Psr\Http\Message\ResponseInterface;

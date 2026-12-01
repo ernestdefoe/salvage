@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Work;
+namespace ErnestDefoe\Salvage\Work;
 
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Illuminate\Contracts\Queue\Queue;

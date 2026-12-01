@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Settings;
 use PHPUnit\Framework\Attributes\Test;
 
 class TrackingTest extends SalvageTestCase

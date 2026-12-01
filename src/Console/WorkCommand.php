@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Console;
+namespace ErnestDefoe\Salvage\Console;
 
-use Ernestdefoe\Salvage\Work\Enqueue;
-use Ernestdefoe\Salvage\Work\Runner;
+use ErnestDefoe\Salvage\Work\Enqueue;
+use ErnestDefoe\Salvage\Work\Runner;
 use Flarum\Console\AbstractCommand;
 use Symfony\Component\Console\Input\InputOption;
 

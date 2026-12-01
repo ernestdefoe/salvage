@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Content;
+namespace ErnestDefoe\Salvage\Content;
 
 use DOMElement;
 use DOMXPath;

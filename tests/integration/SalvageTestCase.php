@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Net\Resolver;
-use Ernestdefoe\Salvage\Net\Transport;
-use Ernestdefoe\Salvage\Tests\integration\Fakes\FakeResolver;
-use Ernestdefoe\Salvage\Tests\integration\Fakes\FakeTransport;
-use Ernestdefoe\Salvage\Work\Runner;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Net\Resolver;
+use ErnestDefoe\Salvage\Net\Transport;
+use ErnestDefoe\Salvage\Tests\integration\Fakes\FakeResolver;
+use ErnestDefoe\Salvage\Tests\integration\Fakes\FakeTransport;
+use ErnestDefoe\Salvage\Work\Runner;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

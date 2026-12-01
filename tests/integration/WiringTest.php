@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
-use Ernestdefoe\Salvage\Net\CurlTransport;
-use Ernestdefoe\Salvage\Net\DnsResolver;
-use Ernestdefoe\Salvage\Net\Fetcher;
-use Ernestdefoe\Salvage\Net\Resolver;
-use Ernestdefoe\Salvage\Net\Transport;
-use Ernestdefoe\Salvage\Work\Enqueue;
-use Ernestdefoe\Salvage\Work\Runner;
+use ErnestDefoe\Salvage\Net\CurlTransport;
+use ErnestDefoe\Salvage\Net\DnsResolver;
+use ErnestDefoe\Salvage\Net\Fetcher;
+use ErnestDefoe\Salvage\Net\Resolver;
+use ErnestDefoe\Salvage\Net\Transport;
+use ErnestDefoe\Salvage\Work\Enqueue;
+use ErnestDefoe\Salvage\Work\Runner;
 use Illuminate\Contracts\Cache\Repository;
 use PHPUnit\Framework\Attributes\Test;
 

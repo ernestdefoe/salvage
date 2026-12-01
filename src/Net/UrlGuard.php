@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Net;
+namespace ErnestDefoe\Salvage\Net;
 
 /**
  * The first gate every URL passes, before any DNS lookup: scheme, credentials,

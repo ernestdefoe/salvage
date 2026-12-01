@@ -55,12 +55,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Salvage\\": "src/"
-        }
+            "ErnestDefoe\\Salvage\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Salvage\\Tests\\": "tests/"
+            "ErnestDefoe\\Salvage\\Tests\\": "tests/"
         }
     },
     "require-dev": {

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Api;
+namespace ErnestDefoe\Salvage\Api;
 
-use Ernestdefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Settings;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\EmptyResponse;

@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\Salvage\Tests\integration;
+namespace ErnestDefoe\Salvage\Tests\integration;
 
 use Carbon\Carbon;
-use Ernestdefoe\Salvage\Link;
-use Ernestdefoe\Salvage\Settings;
-use Ernestdefoe\Salvage\Work\Archive;
-use Ernestdefoe\Salvage\Work\Mirror;
-use Ernestdefoe\Salvage\Work\Runner;
+use ErnestDefoe\Salvage\Link;
+use ErnestDefoe\Salvage\Settings;
+use ErnestDefoe\Salvage\Work\Archive;
+use ErnestDefoe\Salvage\Work\Mirror;
+use ErnestDefoe\Salvage\Work\Runner;
 use Illuminate\Contracts\Filesystem\Factory;
 use PHPUnit\Framework\Attributes\Test;
 
