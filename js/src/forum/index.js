@@ -3,7 +3,8 @@ import Post from 'flarum/forum/components/Post';
 import { override } from 'flarum/common/extend';
 
 // flarum/flags asks each flag type how its flag reads; ours names the
-// broken links. -10: after Flags itself has added flagReason.
+// broken links. A component override has no Flarum 2 extender, so it stays in
+// an initializer: -10 runs it after Flags itself has added flagReason.
 app.initializers.add(
   'ernestdefoe-salvage',
   () => {
@@ -17,3 +18,5 @@ app.initializers.add(
   },
   -10
 );
+
+export { default as extend } from './extend';
