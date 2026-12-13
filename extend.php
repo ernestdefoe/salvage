@@ -4,19 +4,30 @@ use ErnestDefoe\Salvage\Api;
 use ErnestDefoe\Salvage\Console\WorkCommand;
 use ErnestDefoe\Salvage\Listener\TrackPostLinks;
 use ErnestDefoe\Salvage\Provider;
-use ErnestDefoe\Salvage\Settings;
-use ErnestDefoe\Salvage\Work\Mirror;
 use Flarum\Extend;
 use Flarum\Foundation\Paths;
 use Flarum\Http\UrlGenerator;
 use Flarum\Post\CommentPost;
 use Illuminate\Console\Scheduling\Event;
 
-$settings = new Extend\Settings();
-
-foreach (Settings::DEFAULTS as $key => $value) {
-    $settings->default($key, $value);
-}
+// extend.php runs on every request, so it never reads one of Salvage's own
+// class constants (Settings::DEFAULTS, Mirror::DISK): that would autoload the
+// class at boot and take every request down while a deploy is updating
+// Composer's files. The literals below are kept in step with Settings::DEFAULTS
+// and Mirror::DISK by ExtendPhpTest.
+$settings = (new Extend\Settings())
+    ->default('ernestdefoe-salvage.check_links', true)
+    ->default('ernestdefoe-salvage.mirror_images', true)
+    ->default('ernestdefoe-salvage.use_fof_upload', true)
+    ->default('ernestdefoe-salvage.per_run', 40)
+    ->default('ernestdefoe-salvage.recheck_days', 30)
+    ->default('ernestdefoe-salvage.max_image_kb', 5120)
+    ->default('ernestdefoe-salvage.daily_mb', 500)
+    ->default('ernestdefoe-salvage.skip_domains', '')
+    ->default('ernestdefoe-salvage.archive', true)
+    ->default('ernestdefoe-salvage.auto_archive', false)
+    ->default('ernestdefoe-salvage.flag_posts', false)
+    ->default('ernestdefoe-salvage.scan_cursor', '');
 
 return [
     // Only for flarum/flags: how a "broken link" flag reads. Without Flags,
@@ -47,7 +58,7 @@ return [
     // Mirrored images when FoF Upload is not used. A Flarum disk, so a forum
     // can point it at S3 or anywhere else like its other disks.
     (new Extend\Filesystem())
-        ->disk(Mirror::DISK, fn (Paths $paths, UrlGenerator $url) => [
+        ->disk('ernestdefoe-salvage', fn (Paths $paths, UrlGenerator $url) => [
             'root' => "$paths->public/assets/salvage",
             'url' => $url->to('forum')->path('assets/salvage'),
             'visibility' => 'public',
