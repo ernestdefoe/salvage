@@ -41,11 +41,11 @@ A [Flarum 2](https://flarum.org) extension against link rot. Pictures hotlinked 
 
 ```sh
 composer require ernestdefoe/salvage
-php flarum migrate
+php flarum extension:enable ernestdefoe-salvage
 php flarum cache:clear
 ```
 
-Then enable **Salvage** in the admin panel and press **Scan existing posts** once.
+Enabling runs Salvage's migrations; you can enable it in the admin panel instead of with the command. Then press **Scan existing posts** once on its admin page.
 
 ## Updating
 
